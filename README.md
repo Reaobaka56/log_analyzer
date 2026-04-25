@@ -1,4 +1,4 @@
-# 🔍 Log Analyzer MVP
+#  Log Analyzer MVP
 
 AI-powered log analysis tool. Upload or paste logs, get instant insights.
 
