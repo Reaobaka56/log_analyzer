@@ -1,0 +1,11 @@
+2024-04-25 10:30:00 ERROR Database connection failed: connection timeout after 30000ms
+2024-04-25 10:30:01 WARN Retrying database connection (attempt 1/3)
+2024-04-25 10:30:02 INFO Server health check initiated
+2024-04-25 10:30:05 ERROR Database connection failed: connection timeout after 30000ms
+2024-04-25 10:30:06 WARN Retrying database connection (attempt 2/3)
+2024-04-25 10:30:10 INFO Cache refreshed successfully
+2024-04-25 10:30:15 ERROR Database connection failed: connection timeout after 30000ms
+2024-04-25 10:30:16 FATAL Could not establish database connection after 3 attempts
+2024-04-25 10:30:17 ERROR Service unavailable - database dependency failed
+2024-04-25 10:30:18 INFO Starting graceful shutdown sequence
+2024-04-25 10:30:20 INFO All connections closed cleanly
